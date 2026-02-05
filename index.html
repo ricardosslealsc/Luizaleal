@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>NAILSLEALL por Luiza Leal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --primary:#c89aa6;
+  --dark:#1c1c1c;
+  --light:#f7f4f5;
+  --gray:#777;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  font-family:'Poppins', sans-serif;
+  color:var(--dark);
+}
+
+/* HERO */
+.hero{
+  height:100vh;
+  background-size:cover;
+  background-position:center;
+  animation:slide 18s infinite;
+}
+
+@keyframes slide{
+  0%{background-image:url("foto4.jpg");}
+  33%{background-image:url("foto3.jpg");}
+  66%{background-image:url("foto1.jpg");}
+}
+
+.overlay{
+  background:rgba(0,0,0,0.55);
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:30px;
+  color:#fff;
+}
+
+.overlay h1{
+  font-family:'Playfair Display', serif;
+  font-size:3rem;
+  letter-spacing:2px;
+}
+
+.overlay p{
+  margin:14px 0 30px;
+  font-weight:300;
+}
+
+/* BOTÕES */
+.btn{
+  padding:14px 36px;
+  border-radius:40px;
+  text-decoration:none;
+  font-weight:500;
+  display:inline-block;
+}
+
+.btn-primary{background:var(--primary);color:#fff;}
+.btn-dark{background:var(--dark);color:#fff;}
+.btn-whatsapp{background:#25d366;color:#fff;}
+
+/* SEÇÕES */
+.section{
+  padding:75px 22px;
+  text-align:center;
+}
+
+.section.light{background:var(--light);}
+
+.section h2{
+  font-family:'Playfair Display', serif;
+  font-size:2.2rem;
+  margin-bottom:25px;
+}
+
+.section p{color:var(--gray);}
+
+/* SERVIÇOS */
+.services{
+  max-width:600px;
+  margin:0 auto;
+}
+
+.service{
+  padding:18px 0;
+  border-bottom:1px solid #ddd;
+}
+
+.service span{
+  display:block;
+  font-size:.9rem;
+  color:var(--gray);
+  margin-top:5px;
+}
+
+/* GALERIA */
+.gallery{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:15px;
+}
+
+.gallery a{
+  padding:16px 24px;
+  border:1px solid var(--primary);
+  border-radius:30px;
+  color:var(--primary);
+  text-decoration:none;
+  font-weight:500;
+}
+
+/* FOOTER */
+footer{
+  background:var(--dark);
+  color:#fff;
+  text-align:center;
+  padding:20px;
+  font-size:.85rem;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO (SEM AGENDAMENTO) -->
+<section class="hero">
+  <div class="overlay">
+    <h1>NAILSLEALL</h1>
+    <p>Alongamentos sofisticados por Luiza Leal</p>
+    <a href="#servicos" class="btn btn-primary">
+      Conheça os serviços
+    </a>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="section">
+  <h2>Atendimento</h2>
+  <p>📍 Florianópolis • Coqueiros</p>
+  <p>Segunda a sábado • 9h às 19h</p>
+</section>
+
+<!-- SERVIÇOS -->
+<section class="section light" id="servicos">
+  <h2>Serviços</h2>
+
+  <div class="services">
+    <div class="service">
+      <strong>Alongamento em Gel</strong>
+      <span>⏱ 3 horas</span>
+    </div>
+    <div class="service">
+      <strong>Banho em Gel</strong>
+      <span>⏱ 2 horas</span>
+    </div>
+    <div class="service">
+      <strong>Blindagem</strong>
+      <span>⏱ 1 hora</span>
+    </div>
+    <div class="service">
+      <strong>Decoração</strong>
+      <span>⏱ 1 hora</span>
+    </div>
+  </div>
+
+  <br>
+  <a href="#trabalhos" class="btn btn-dark">
+    Ver trabalhos
+  </a>
+</section>
+
+<!-- GALERIA -->
+<section class="section" id="trabalhos">
+  <h2>Trabalhos</h2>
+
+  <div class="gallery">
+    <a href="https://www.instagram.com/p/DUG4eyhjlMG/" target="_blank">Ver Foto</a>
+    <a href="https://www.instagram.com/p/DOzRm_bjhRQ/" target="_blank">Ver Foto</a>
+    <a href="https://www.instagram.com/p/DUE0hQajl1t/" target="_blank">Ver Foto</a>
+    <a href="https://www.instagram.com/p/DUBMvSmjuy0/" target="_blank">Ver Foto</a>
+    <a href="https://www.instagram.com/p/DT6Q6Iejo1X/" target="_blank">Ver Foto</a>
+    <a href="https://www.instagram.com/p/DPxPSGsjtNs/" target="_blank">Ver Foto</a>
+  </div>
+
+  <br>
+  <a href="#agendamento" class="btn btn-primary">
+    Quero agendar
+  </a>
+</section>
+
+<!-- AGENDAMENTO (SÓ AQUI) -->
+<section class="section light" id="agendamento">
+  <h2>Agendamento Online</h2>
+  <p>Escolha o melhor horário disponível.</p>
+  <br>
+  <a class="btn btn-primary" href="https://calendar.app.google/KxkvTaVLSwNwhA9t6" target="_blank">
+    Abrir Agenda
+  </a>
+</section>
+
+<!-- CONTATO -->
+<section class="section">
+  <h2>Contato</h2>
+  <p>📲 WhatsApp: (48) 9188-4648</p>
+  <br>
+  <a class="btn btn-whatsapp" href="https://wa.me/554891884648" target="_blank">
+    Falar no WhatsApp
+  </a>
+</section>
+
+<footer>
+  © NAILSLEALL por Luiza Leal
+</footer>
+
+</body>
+</html>
